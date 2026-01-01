@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "title": "DevOps Zero to Hero",
+        "description": "A complete guide to becoming a DevOps Engineer. Covers Linux, Git, Jenkins, Docker, Kubernetes, Ansible, Terraform, and Prometheus.",
+        "thumbnail": "https://placehold.co/600x400/4f46e5/FFF?text=DevOps+Zero+to+Hero",
+        "link": "https://www.youtube.com/playlist?list=PLdpzxOOALow5ZF3VcfDTFl9Cs13a5Wb6_",
+        "category": "DevOps"
+    },
+    {
+        "id": 2,
+        "title": "AWS Zero to Hero",
+        "description": "Master Amazon Web Services (AWS) from scratch. Learn EC2, S3, IAM, VPC, and more with hands-on labs and real-time projects.",
+        "thumbnail": "https://placehold.co/600x400/ea580c/FFF?text=AWS+Zero+to+Hero",
+        "link": "https://www.youtube.com/playlist?list=PLdpzxOOALow7sW4DvT-cblYt8y7NnZJDq",
+        "category": "Cloud"
+    },
+    {
+        "id": 3,
+        "title": "Kubernetes Zero to Hero",
+        "description": "Deep dive into K8s architecture, Pods, Services, Deployments, StatefulSets, Ingress, and Helm charts.",
+        "thumbnail": "https://placehold.co/600x400/2563eb/FFF?text=Kubernetes+Mastery",
+        "link": "https://www.youtube.com/playlist?list=PLdpzxOOALow7ySaaUAq8vJ5sJZb4F2t_9",
+        "category": "Containerization"
+    },
+    {
+        "id": 4,
+        "title": "Terraform Zero to Hero",
+        "description": "Learn Infrastructure as Code (IaC) with Terraform. Write, plan, and apply configurations to manage cloud resources.",
+        "thumbnail": "https://placehold.co/600x400/7c3aed/FFF?text=Terraform+IaC",
+        "link": "https://www.youtube.com/playlist?list=PLdpzxOOALow7k1l_sHw93B32LZaTA5O2X",
+        "category": "IaC"
+    },
+    {
+        "id": 5,
+        "title": "Python for DevOps",
+        "description": "Python scripting essentials for DevOps. Automate tasks, interact with APIs, and build tools.",
+        "thumbnail": "https://placehold.co/600x400/16a34a/FFF?text=Python+for+DevOps",
+        "link": "https://www.youtube.com/playlist?list=PLdpzxOOALow56PZ9dYkL6_w1F6q_u8V6_",
+        "category": "Programming"
+    },
+    {
+        "id": 6,
+        "title": "Azure Zero to Hero",
+        "description": "Comprehensive guide to Microsoft Azure cloud platform. Learn Virtual Machines, VNets, Azure DevOps, and more.",
+        "thumbnail": "https://placehold.co/600x400/0ea5e9/FFF?text=Azure+Cloud",
+        "link": "https://www.youtube.com/playlist?list=PLdpzxOOALow51Wv6L5G47wM6U99B6qK_7",
+        "category": "Cloud"
+    }
+]

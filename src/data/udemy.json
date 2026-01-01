@@ -1,0 +1,35 @@
+[
+    {
+        "id": 1,
+        "title": "Ultimate DevOps Project Implementation",
+        "description": "Real-world DevOps projects. Build CI/CD pipelines, deploy to AWS/Azure, set up monitoring with Prometheus & Grafana.",
+        "thumbnail": "https://placehold.co/600x400/db2777/FFF?text=DevOps+Projects",
+        "rating": 4.8,
+        "students": 15000,
+        "price": "$12.99",
+        "link": "https://www.udemy.com/course/devops-projects/",
+        "category": "Projects"
+    },
+    {
+        "id": 2,
+        "title": "Ultimate DevOps and Cloud Interview Guide",
+        "description": "Crack your next DevOps interview with confidence. Covers top interview questions, scenarios, and resume tips.",
+        "thumbnail": "https://placehold.co/600x400/9333ea/FFF?text=Interview+Guide",
+        "rating": 4.9,
+        "students": 8000,
+        "price": "$14.99",
+        "link": "https://www.udemy.com/course/devops-interview-guide/",
+        "category": "Career"
+    },
+    {
+        "id": 3,
+        "title": "MLOps Zero to Hero",
+        "description": "Bridge the gap between DevOps and Machine Learning. Learn to deploy, monitor, and manage ML models in production.",
+        "thumbnail": "https://placehold.co/600x400/e11d48/FFF?text=MLOps+Bootcamp",
+        "rating": 4.7,
+        "students": 5000,
+        "price": "$19.99",
+        "link": "https://www.udemy.com/course/mlops-zero-to-hero/",
+        "category": "MLOps"
+    }
+]

@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "title": "E-Commerce Infrastructure Migration",
+        "description": "Migrated a monolithic e-commerce application to Microservices architecture on AWS using EKS and Terrafrom.",
+        "techStack": [
+            "AWS",
+            "Kubernetes",
+            "Terraform",
+            "Jenkins"
+        ],
+        "status": "Completed",
+        "image": "https://placehold.co/600x400/0f766e/FFF?text=Migration+Project"
+    },
+    {
+        "id": 2,
+        "title": "FinTech CI/CD Pipeline Automation",
+        "description": "Designed and implemented secure CI/CD pipelines for a FinTech startup, enforcing compliance and automated testing.",
+        "techStack": [
+            "GitLab CI",
+            "Docker",
+            "Snyk",
+            "SonarQube"
+        ],
+        "status": "In Progress",
+        "image": "https://placehold.co/600x400/0891b2/FFF?text=FinTech+Automation"
+    },
+    {
+        "id": 3,
+        "title": "Healthcare Data Lake Setup",
+        "description": "Built a scalable Data Lake on Azure for storing and analyzing medical records, ensuring HIPAA compliance.",
+        "techStack": [
+            "Azure",
+            "Data Brew",
+            "Synapse",
+            "PowerBI"
+        ],
+        "status": "Completed",
+        "image": "https://placehold.co/600x400/0284c7/FFF?text=Health+Data+Lake"
+    }
+]
